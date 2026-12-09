@@ -48,6 +48,15 @@ tags: []
 ---
 ```
 
+## Works with
+
+It is just a folder of Markdown files, so use whatever you like:
+
+- **Just starting, solo:** [Obsidian](https://obsidian.md) (free for personal use). Open the folder as a vault. Keep it in iCloud or Google Drive if you do not want Git.
+- **Developers:** VS Code, Cursor, Zed or any editor, plus Git.
+- **Teams and organizations:** GitHub or GitLab with pull requests. Everyone picks their own editor. A shared drive works too, but has no change history or review.
+- **With an AI assistant:** Claude Code reads `CLAUDE.md` automatically. For other tools, paste its contents into the project instructions or rename it to `AGENTS.md`.
+
 ## Using an AI assistant (optional)
 
 `CLAUDE.md` describes the structure and rules so an assistant can maintain the brain with
